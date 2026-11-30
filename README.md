@@ -205,3 +205,4 @@ python scripts/build_cutouts.py
 
 This reads from `../../eos-data`. It needs `healpy`, `reproject`, `astropy`
 and `scipy`.
+# PHYS345Research
