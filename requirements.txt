@@ -1,0 +1,10 @@
+# Eos Halpha / X-ray project: everything needed to use and rebuild the data pack
+numpy
+scipy
+matplotlib
+astropy>=5.0
+healpy
+reproject
+astroquery
+jupyter
+ipykernel
